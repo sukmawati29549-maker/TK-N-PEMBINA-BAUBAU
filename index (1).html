@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TK Negeri Pembina Baubau — TK Negeri Islami, Ceria &amp; Berbudaya</title>
+<meta name="description" content="TK Negeri Pembina Baubau: sekolah taman kanak-kanak negeri di Jl. Budi Utomo, Kelurahan Wangkanapi, Kota Baubau. Pembelajaran berbasis bermain, tahfiz Al-Qur'an, budaya lokal, dan kemitraan erat dengan keluarga.">
+<meta name="keywords" content="TK Negeri Baubau, TK Pembina Baubau, PPDB TK Negeri Baubau, TK Negeri Pembina, sekolah anak usia dini Sulawesi Tenggara">
+<meta property="og:title" content="TK Negeri Pembina Baubau">
+<meta property="og:description" content="Mewujudkan anak yang berakhlak Islami, mencintai budaya lokal, cerdas, mandiri, kreatif, dan berkarakter.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#2E9CCA; --sky-dark:#1B7BA6; --green:#4CAF6D; --green-dark:#358F52;
+  --yellow:#FFC93C; --orange:#FF8A3D; --navy:#16425B; --cream:#FEFBF2; --cream-2:#FFF6E1;
+  --ink:#1E2A32; --white:#FFFFFF;
+  --radius-lg:28px; --radius-md:18px; --radius-sm:10px;
+  --shadow:0 10px 30px -12px rgba(22,66,91,0.25);
+  --font-display:'Baloo 2', sans-serif; --font-body:'Plus Jakarta Sans', sans-serif;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+body{margin:0; font-family:var(--font-body); color:var(--ink); background:var(--cream); line-height:1.6; overflow-x:hidden;}
+h1,h2,h3,h4{font-family:var(--font-display); color:var(--navy); margin:0 0 .5em; line-height:1.15;}
+p{margin:0 0 1em;} a{color:inherit; text-decoration:none;} img{max-width:100%; display:block;}
+.container{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+.eyebrow{display:inline-flex; align-items:center; gap:8px; font-family:var(--font-display); font-weight:600; font-size:.85rem; letter-spacing:.03em; color:var(--green-dark); background:rgba(76,175,109,0.12); padding:6px 16px; border-radius:999px; margin-bottom:14px;}
+.section{padding:88px 0 64px; position:relative;}
+.section-alt{background:var(--white);}
+.section-head{max-width:680px; margin-bottom:44px;}
+.section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+.section h2{font-size:clamp(1.7rem,3.2vw,2.4rem);}
+.lead{color:#4B5C66; font-size:1.05rem;}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; font-family:var(--font-display); font-weight:600; font-size:1rem; padding:14px 28px; border-radius:999px; border:none; cursor:pointer; transition:transform .2s ease, box-shadow .2s ease, background .2s ease; white-space:nowrap;}
+.btn:focus-visible{outline:3px solid var(--navy); outline-offset:3px;}
+.btn-primary{background:var(--orange); color:#fff; box-shadow:0 8px 20px -6px rgba(255,138,61,.6);}
+.btn-primary:hover{transform:translateY(-3px); box-shadow:0 12px 26px -6px rgba(255,138,61,.7);}
+.btn-outline{background:transparent; color:var(--navy); border:2px solid var(--navy);}
+.btn-outline:hover{background:var(--navy); color:#fff; transform:translateY(-3px);}
+.btn-sky{background:var(--sky); color:#fff; box-shadow:0 8px 20px -6px rgba(46,156,202,.55);}
+.btn-sky:hover{transform:translateY(-3px);}
+.btn-block{width:100%;}
+header{position:fixed; top:0; left:0; right:0; z-index:200; background:rgba(254,251,242,0.9); backdrop-filter:blur(8px); border-bottom:1px solid rgba(22,66,91,.08); transition:box-shadow .3s ease;}
+header.scrolled{box-shadow:0 6px 20px -10px rgba(22,66,91,.25);}
+.nav-wrap{max-width:var(--maxw); margin:0 auto; padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px;}
+.brand{display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:800; color:var(--navy); font-size:1.1rem;}
+.brand-badge{width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--sky),var(--green)); display:flex; align-items:center; justify-content:center; font-size:1.3rem; flex-shrink:0;}
+.brand small{display:block; font-family:var(--font-body); font-weight:500; font-size:.66rem; color:#5b6b74;}
+nav.main-nav{display:flex; gap:2px;}
+nav.main-nav a{font-weight:600; font-size:.9rem; padding:10px 12px; border-radius:999px; color:var(--navy); transition:background .2s ease, color .2s ease;}
+nav.main-nav a:hover{background:rgba(46,156,202,.12); color:var(--sky-dark);}
+.nav-cta{display:flex; align-items:center; gap:10px;}
+.hamburger{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;}
+.hamburger span{width:26px; height:3px; background:var(--navy); border-radius:2px; transition:.25s;}
+.mobile-menu{display:none; position:fixed; inset:0 0 0 auto; top:0; right:-100%; width:min(320px,84vw); height:100vh; background:var(--cream); z-index:250; box-shadow:-10px 0 30px rgba(0,0,0,.15); padding:24px; flex-direction:column; gap:6px; transition:right .3s ease; overflow-y:auto;}
+.mobile-menu.open{right:0;}
+.mobile-menu a{padding:14px 10px; font-weight:600; font-size:1.05rem; border-bottom:1px solid rgba(22,66,91,.08); color:var(--navy);}
+.mobile-menu-close{align-self:flex-end; background:none; border:none; font-size:1.6rem; cursor:pointer; color:var(--navy);}
+.scrim{display:none; position:fixed; inset:0; background:rgba(22,66,91,.35); z-index:240;}
+.scrim.open{display:block;}
+.hero{padding:150px 0 70px; position:relative; overflow:hidden; background:radial-gradient(circle at 15% 20%, rgba(255,201,60,.25), transparent 45%), radial-gradient(circle at 90% 10%, rgba(46,156,202,.18), transparent 45%), var(--cream);}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center;}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.3rem); margin-bottom:.4em;}
+.hero h1 .accent{color:var(--green-dark);}
+.hero-cta{display:flex; flex-wrap:wrap; gap:14px; margin:28px 0 8px;}
+.npsn-badge{display:inline-flex; align-items:center; gap:8px; background:var(--white); border:2px solid rgba(22,66,91,.12); padding:8px 16px; border-radius:999px; font-size:.82rem; font-weight:700; color:var(--navy); margin-bottom:16px;}
+.hero-art{position:relative; display:flex; justify-content:center;}
+.arch-frame{width:100%; max-width:420px; aspect-ratio:4/5; border-radius:200px 200px 24px 24px; background:linear-gradient(180deg,#BFE6F5 0%,#EAF7FF 55%,#FFF6E1 100%); border:10px solid var(--white); box-shadow:var(--shadow); overflow:hidden; position:relative;}
+.arch-frame img{width:100%; height:100%; object-fit:cover;}
+.floaty{position:absolute; animation:float 5s ease-in-out infinite;}
+.floaty.f2{animation-delay:1.2s;} .floaty.f3{animation-delay:2.4s;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+.stat-row{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:56px;}
+.stat-card{background:var(--white); border-radius:var(--radius-md); padding:20px 14px; text-align:center; box-shadow:var(--shadow); border-bottom:4px solid var(--sky);}
+.stat-card:nth-child(2){border-color:var(--green);} .stat-card:nth-child(3){border-color:var(--yellow);} .stat-card:nth-child(4){border-color:var(--orange);}
+.stat-card .num{font-family:var(--font-display); font-size:2rem; font-weight:800; color:var(--navy);}
+.stat-card .lbl{font-size:.82rem; color:#5b6b74; font-weight:600;}
+.divider-wrap{line-height:0;} .divider-wrap svg{width:100%; height:auto; display:block;}
+.welcome{display:grid; grid-template-columns:220px 1fr; gap:36px; align-items:center; background:var(--white); border-radius:var(--radius-lg); padding:36px; box-shadow:var(--shadow);}
+.avatar-circle{width:100%; aspect-ratio:1; border-radius:50%; background:linear-gradient(160deg,var(--yellow),var(--orange)); display:flex; align-items:center; justify-content:center; font-size:3.4rem; box-shadow:var(--shadow);}
+.welcome blockquote{font-size:1.08rem; font-style:italic; color:var(--navy); margin:0 0 14px; border-left:4px solid var(--green); padding-left:18px;}
+.welcome .signee{font-family:var(--font-display); font-weight:700; color:var(--navy);}
+.about-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:start;}
+.value-list{display:grid; gap:16px; margin-top:18px;}
+.value-item{display:flex; gap:14px; align-items:flex-start; background:var(--cream-2); padding:16px 18px; border-radius:var(--radius-md);}
+.value-item .icon{width:44px; height:44px; border-radius:12px; background:var(--white); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 10px rgba(0,0,0,.06);}
+.about-panel{background:var(--white); border-radius:var(--radius-lg); padding:0; box-shadow:var(--shadow); overflow:hidden;}
+.about-panel .photo{width:100%; aspect-ratio:16/10; object-fit:cover;}
+.about-panel .body{padding:26px;}
+.about-panel h3{font-size:1.1rem; margin-bottom:10px;}
+.about-panel .tag-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+.tag-pill{background:var(--cream); border:1px solid rgba(22,66,91,.12); padding:6px 14px; border-radius:999px; font-size:.82rem; font-weight:600; color:var(--navy);}
+.vismis-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:40px; align-items:stretch;}
+.visi-card{background:linear-gradient(160deg,var(--sky),var(--sky-dark)); color:#fff; border-radius:var(--radius-lg); padding:40px 32px; display:flex; flex-direction:column; justify-content:center; box-shadow:var(--shadow); position:relative; overflow:hidden;}
+.visi-card::after{content:"”"; position:absolute; right:20px; top:-10px; font-size:8rem; font-family:var(--font-display); opacity:.18;}
+.visi-card .eyebrow{background:rgba(255,255,255,.18); color:#fff;}
+.visi-card blockquote{font-size:1.2rem; font-weight:600; line-height:1.5; margin:0;}
+.misi-list{list-style:none; margin:0; padding:0; display:grid; gap:14px;}
+.misi-list li{display:flex; gap:14px; align-items:flex-start; background:var(--white); border-radius:var(--radius-md); padding:16px 18px; box-shadow:var(--shadow);}
+.misi-num{font-family:var(--font-display); font-weight:800; color:var(--white); background:var(--green); width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:.9rem;}
+.card-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+.feature-card{background:var(--white); border-radius:var(--radius-md); padding:26px 22px; box-shadow:var(--shadow); transition:transform .25s ease, box-shadow .25s ease; border-top:4px solid var(--sky);}
+.feature-card:hover{transform:translateY(-6px); box-shadow:0 16px 34px -14px rgba(22,66,91,.35);}
+.feature-card:nth-child(3n+2){border-color:var(--green);} .feature-card:nth-child(3n+3){border-color:var(--orange);}
+.feature-card .icon-badge{width:52px; height:52px; border-radius:14px; background:var(--cream-2); display:flex; align-items:center; justify-content:center; margin-bottom:14px;}
+.feature-card h3{font-size:1.05rem; margin-bottom:6px;} .feature-card p{font-size:.92rem; color:#5b6b74; margin:0;}
+.gallery-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:26px;}
+.tab-btn{border:2px solid rgba(22,66,91,.15); background:var(--white); padding:8px 18px; border-radius:999px; font-family:var(--font-display); font-weight:600; cursor:pointer; font-size:.88rem; color:var(--navy);}
+.tab-btn.active{background:var(--navy); border-color:var(--navy); color:#fff;}
+.gallery-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px;}
+.gallery-item{position:relative; border-radius:var(--radius-md); overflow:hidden; aspect-ratio:4/3; cursor:pointer; box-shadow:var(--shadow);}
+.gallery-item.hide{display:none;}
+.gallery-item .ph{width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; background:linear-gradient(135deg,var(--sky),var(--green)); color:#fff; text-align:center; padding:10px; font-size:.8rem; font-weight:600;}
+.gallery-item img{display:none; width:100%; height:100%; object-fit:cover;}
+.gallery-item.img-missing .ph{display:flex;}
+.gallery-item:not(.img-missing) img{display:block;}
+.gallery-item:not(.img-missing) .ph{display:none;}
+.gallery-item figcaption{position:absolute; left:0; right:0; bottom:0; background:linear-gradient(0deg,rgba(0,0,0,.55),transparent); color:#fff; font-size:.78rem; font-weight:600; padding:20px 12px 8px; margin:0;}
+.gallery-item .ph figcaption{position:static; background:none; padding:0;}
+.news-cal-grid{display:grid; grid-template-columns:1.4fr 1fr; gap:26px; margin-top:44px;}
+.news-card{background:var(--white); border-radius:var(--radius-md); padding:20px; box-shadow:var(--shadow); display:flex; gap:14px; margin-bottom:14px;}
+.news-date{font-family:var(--font-display); font-weight:700; background:var(--yellow); color:var(--navy); border-radius:12px; padding:8px 10px; text-align:center; min-width:58px; height:fit-content;}
+.cal-panel{background:var(--navy); color:#fff; border-radius:var(--radius-md); padding:22px; box-shadow:var(--shadow);}
+.cal-panel h3{color:#fff;}
+.cal-item{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid rgba(255,255,255,.15); font-size:.9rem;}
+.ppdb-steps{display:grid; grid-template-columns:repeat(6,1fr); gap:16px; margin-bottom:44px;}
+.step-card{background:var(--white); border-radius:var(--radius-md); padding:20px 16px; box-shadow:var(--shadow); position:relative;}
+.step-num{font-family:var(--font-display); font-weight:800; font-size:1.4rem; color:var(--sky); margin-bottom:6px;}
+.ppdb-two-col{display:grid; grid-template-columns:1fr 1fr; gap:34px;}
+.req-list{list-style:none; margin:0 0 20px; padding:0; display:grid; gap:10px;}
+.req-list li{display:flex; gap:10px; align-items:flex-start; font-size:.95rem;}
+.req-check{color:var(--green-dark); font-weight:800;}
+.fee-table{width:100%; border-collapse:collapse; background:var(--white); border-radius:var(--radius-md); overflow:hidden; box-shadow:var(--shadow);}
+.fee-table th, .fee-table td{padding:12px 16px; text-align:left; font-size:.92rem;}
+.fee-table thead{background:var(--navy); color:#fff;}
+.fee-table tbody tr:nth-child(even){background:var(--cream-2);}
+.fee-note{font-size:.8rem; color:#5b6b74; margin-top:10px;}
+.ppdb-form{background:var(--white); border-radius:var(--radius-lg); padding:32px; box-shadow:var(--shadow);}
+.form-row{display:grid; gap:6px; margin-bottom:16px;}
+.form-row label{font-weight:700; font-size:.88rem; color:var(--navy);}
+.form-row input, .form-row select, .form-row textarea{padding:12px 14px; border-radius:var(--radius-sm); border:2px solid rgba(22,66,91,.15); font-family:var(--font-body); font-size:.95rem; background:var(--cream);}
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus{outline:none; border-color:var(--sky);}
+.form-grid-2{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+.form-success{display:none; background:rgba(76,175,109,.12); border:2px solid var(--green); border-radius:var(--radius-md); padding:16px; margin-top:16px; font-weight:600; color:var(--green-dark);}
+.form-success.show{display:block;}
+.testi-track{display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:12px;}
+.testi-card{min-width:300px; scroll-snap-align:start; background:var(--white); border-radius:var(--radius-md); padding:26px; box-shadow:var(--shadow);}
+.testi-stars{color:var(--yellow); font-size:1.1rem; margin-bottom:10px; letter-spacing:2px;}
+.testi-name{font-family:var(--font-display); font-weight:700; color:var(--navy); margin-top:14px;}
+.testi-role{font-size:.8rem; color:#5b6b74;}
+.testi-nav{display:flex; gap:10px; justify-content:center; margin-top:18px;}
+.testi-nav button{width:40px; height:40px; border-radius:50%; border:2px solid var(--navy); background:var(--white); cursor:pointer; font-size:1rem; color:var(--navy);}
+.faq-item{background:var(--white); border-radius:var(--radius-md); box-shadow:var(--shadow); margin-bottom:12px; overflow:hidden;}
+.faq-q{width:100%; text-align:left; padding:18px 22px; background:none; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-family:var(--font-display); font-weight:700; color:var(--navy); font-size:1rem;}
+.faq-q .plus{transition:transform .25s ease; font-size:1.3rem; color:var(--orange);}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px; margin:0; color:#4B5C66; font-size:.94rem;}
+.contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:36px;}
+.contact-info-card{background:var(--white); border-radius:var(--radius-lg); box-shadow:var(--shadow); overflow:hidden;}
+.contact-info-card .map{height:220px; border:none; width:100%;}
+.contact-info-list{padding:24px; display:grid; gap:16px;}
+.contact-info-list .row{display:flex; gap:14px; align-items:flex-start;}
+.contact-info-list .icon{width:42px; height:42px; border-radius:12px; background:var(--cream-2); display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+.social-row{display:flex; gap:10px; margin-top:6px;}
+.social-row a{width:38px; height:38px; border-radius:50%; background:var(--cream-2); display:flex; align-items:center; justify-content:center; font-size:1rem;}
+footer{background:var(--navy); color:#dfe9ee; padding:56px 0 20px; margin-top:40px;}
+.footer-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:32px; margin-bottom:36px;}
+footer h4{color:#fff; font-size:1rem; margin-bottom:14px;}
+footer a{color:#b9cad2; font-size:.92rem; display:block; margin-bottom:8px;}
+footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12); padding-top:18px; text-align:center; font-size:.82rem; color:#8ea3ac;}
+.wa-float{position:fixed; bottom:24px; right:24px; z-index:150; background:#25D366; color:#fff; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 26px -8px rgba(37,211,102,.7); font-size:1.7rem; animation:pulse 2.4s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.07);}}
+.lightbox{position:fixed; inset:0; background:rgba(10,20,25,.9); z-index:300; display:none; align-items:center; justify-content:center; padding:24px;}
+.lightbox.open{display:flex;}
+.lightbox-inner{max-width:800px; width:100%; background:var(--white); border-radius:var(--radius-md); overflow:hidden;}
+.lightbox-inner img{width:100%; display:block;}
+.lightbox-close{position:absolute; top:20px; right:24px; background:#fff; border:none; width:44px; height:44px; border-radius:50%; font-size:1.4rem; cursor:pointer;}
+.reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in-view{opacity:1; transform:translateY(0);}
+@media (max-width:980px){
+  nav.main-nav, .nav-cta .btn-outline{display:none;} .hamburger{display:flex;}
+  .mobile-menu, .scrim{display:flex; flex-direction:column;} .mobile-menu{display:flex;} .scrim{display:none;}
+  .hero-grid, .about-grid, .vismis-grid, .contact-grid, .ppdb-two-col{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+  .ppdb-steps{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .news-cal-grid{grid-template-columns:1fr;}
+  .welcome{grid-template-columns:1fr; text-align:center;}
+  .avatar-circle{max-width:160px; margin:0 auto;}
+  .welcome blockquote{text-align:left;}
+}
+@media (max-width:560px){
+  .card-grid, .gallery-grid, .footer-grid{grid-template-columns:1fr 1fr;}
+  .ppdb-steps{grid-template-columns:1fr 1fr;}
+  .form-grid-2{grid-template-columns:1fr;}
+  .hero{padding-top:130px;}
+}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="nav-wrap">
+    <a href="#beranda" class="brand">
+      <span class="brand-badge">🏫</span>
+      <span>TK Negeri Pembina<br><small>Baubau • NPSN 40404295</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#visimisi">Visi &amp; Misi</a>
+      <a href="#program">Program</a>
+      <a href="#fasilitas">Fasilitas</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#ppdb">PPDB</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#ppdb" class="btn btn-outline" style="padding:10px 20px; font-size:.9rem;">Daftar Sekarang</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="closeMenuBtn" aria-label="Tutup menu">✕</button>
+  <a href="#beranda">Beranda</a>
+  <a href="#tentang">Tentang Kami</a>
+  <a href="#visimisi">Visi &amp; Misi</a>
+  <a href="#program">Program Unggulan</a>
+  <a href="#fasilitas">Fasilitas</a>
+  <a href="#kegiatan">Kegiatan Sekolah</a>
+  <a href="#ppdb">PPDB</a>
+  <a href="#testimoni">Testimoni</a>
+  <a href="#faq">FAQ</a>
+  <a href="#kontak">Kontak</a>
+  <a href="#ppdb" class="btn btn-primary btn-block" style="margin-top:14px;">Daftar Sekarang</a>
+</div>
+
+<section class="hero" id="beranda">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="npsn-badge">🏫 Sekolah Negeri &nbsp;•&nbsp; NPSN 40404295</span>
+      <h1>Tumbuh Bersama, <span class="accent">Berakhlak Islami</span>, Cinta Budaya Lokal</h1>
+      <p class="lead">TK Negeri Pembina Baubau menghadirkan pembelajaran berbasis bermain yang aman, nyaman, dan menyenangkan — memadukan nilai-nilai Islami, kearifan budaya lokal, serta kemitraan erat dengan keluarga.</p>
+      <div class="hero-cta">
+        <a href="#ppdb" class="btn btn-primary">📝 Daftarkan Ananda Sekarang</a>
+        <a href="#tentang" class="btn btn-outline">Kenali Kami Lebih Dekat</a>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="arch-frame">
+        <img src="images/gedung-sekolah-1.jpg" alt="Gedung TK Negeri Pembina Baubau">
+        <div class="floaty" style="top:8%; left:8%; font-size:1.6rem;">⭐</div>
+        <div class="floaty f2" style="top:14%; right:10%; font-size:1.4rem;">📗</div>
+        <div class="floaty f3" style="bottom:18%; left:6%; font-size:1.5rem;">🌿</div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="stat-row reveal">
+      <div class="stat-card"><div class="num">12+</div><div class="lbl">Guru &amp; Pendamping</div></div>
+      <div class="stat-card"><div class="num">6</div><div class="lbl">Ruang Kelas</div></div>
+      <div class="stat-card"><div class="num">15+</div><div class="lbl">Kegiatan &amp; Program</div></div>
+      <div class="stat-card"><div class="num">150+</div><div class="lbl">Peserta Didik</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider1" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section section-alt" id="tentang">
+  <div class="container">
+    <div class="welcome reveal" style="margin-bottom:70px;">
+      <div class="avatar-circle">👩🏻‍🏫</div>
+      <div>
+        <span class="eyebrow">Sambutan Kepala Sekolah</span>
+        <blockquote>"Assalamu'alaikum warahmatullahi wabarakatuh. Selamat datang di TK Negeri Pembina Baubau — rumah kedua bagi putra-putri Bapak/Ibu untuk tumbuh dengan akhlak mulia, gembira dalam belajar, dan bangga akan budaya sendiri. Mari kita bersama membersamai tumbuh kembang generasi Qurani yang cerdas dan mandiri."</blockquote>
+        <div class="signee">Kepala Sekolah, TK Negeri Pembina Baubau</div>
+      </div>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow">📖 Tentang Kami</span>
+      <h2>Mengenal Lebih Dekat TK Negeri Pembina Baubau</h2>
+      <p class="lead">Berlokasi di Jl. Budi Utomo, Kelurahan Wangkanapi, Kecamatan Wolio, Kota Baubau, kami hadir sebagai taman kanak-kanak negeri yang berkomitmen membentuk fondasi akhlak dan kecerdasan anak sejak usia dini.</p>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>TK Negeri Pembina Baubau merupakan sekolah taman kanak-kanak berstatus negeri yang berkomitmen pada pendidikan anak usia dini berlandaskan nilai-nilai Islami sekaligus menghargai kekayaan budaya lokal Kota Baubau. Sebagai TK Pembina, kami terus berbenah menghadirkan suasana belajar yang hangat, aman, dan penuh kegembiraan sebagai rujukan TK di wilayah Kecamatan Wolio.</p>
+        <p>Kami percaya bahwa setiap anak adalah pribadi unik yang perlu didampingi dengan kasih sayang, keteladanan, dan metode belajar sambil bermain agar tumbuh menjadi anak yang berakhlak, cerdas, kreatif, dan mandiri.</p>
+        <div class="value-list">
+          <div class="value-item"><span class="icon">🕌</span><div><strong>Islami</strong><br><span style="font-size:.9rem;color:#5b6b74;">Nilai akidah &amp; akhlak dalam setiap kegiatan harian.</span></div></div>
+          <div class="value-item"><span class="icon">🎨</span><div><strong>Kreatif</strong><br><span style="font-size:.9rem;color:#5b6b74;">Ruang bebas berekspresi melalui seni dan permainan.</span></div></div>
+          <div class="value-item"><span class="icon">🤝</span><div><strong>Family Partnership</strong><br><span style="font-size:.9rem;color:#5b6b74;">Kemitraan erat antara sekolah dan orang tua.</span></div></div>
+        </div>
+      </div>
+      <div class="about-panel reveal">
+        <img class="photo" src="images/gedung-sekolah-2.jpg" alt="Halaman dan gedung TK Negeri Pembina Baubau">
+        <div class="body">
+          <span class="eyebrow">Komitmen Kami</span>
+          <h3>Tumbuh Kembang Anak Usia Dini</h3>
+          <p style="font-size:.94rem; color:#4B5C66;">Kami berkomitmen memberikan stimulasi menyeluruh pada aspek nilai agama &amp; moral, fisik-motorik, kognitif, bahasa, sosial-emosional, dan seni — sesuai tahap perkembangan anak usia 4–6 tahun.</p>
+          <div class="tag-row">
+            <span class="tag-pill">🕋 Akidah Akhlak</span>
+            <span class="tag-pill">🧠 Kognitif</span>
+            <span class="tag-pill">🗣️ Bahasa</span>
+            <span class="tag-pill">🤸 Motorik</span>
+            <span class="tag-pill">🎭 Sosial Emosional</span>
+            <span class="tag-pill">🎶 Seni &amp; Budaya</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider2" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section" id="visimisi">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">🎯 Visi &amp; Misi</span>
+      <h2>Arah dan Tujuan Pendidikan Kami</h2>
+    </div>
+    <div class="vismis-grid">
+      <div class="visi-card reveal">
+        <span class="eyebrow">Visi</span>
+        <blockquote>Mewujudkan anak yang berakhlak Islami, mencintai budaya lokal, cerdas, mandiri, kreatif, dan berkarakter.</blockquote>
+      </div>
+      <ul class="misi-list reveal">
+        <li><span class="misi-num">1</span><span>Menanamkan nilai-nilai Islami dalam kehidupan sehari-hari.</span></li>
+        <li><span class="misi-num">2</span><span>Mengenalkan budaya lokal kepada anak sejak usia dini.</span></li>
+        <li><span class="misi-num">3</span><span>Menjalin kemitraan yang baik dengan keluarga (Family Partnership).</span></li>
+        <li><span class="misi-num">4</span><span>Mengembangkan kreativitas, kemandirian, dan kemampuan sosial anak.</span></li>
+        <li><span class="misi-num">5</span><span>Menciptakan lingkungan belajar yang aman, nyaman, dan menyenangkan.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider3" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section section-alt" id="program">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">✨ Program Unggulan</span>
+      <h2>Belajar Menyeluruh, Menyenangkan, dan Bermakna</h2>
+      <p class="lead">Sembilan program utama yang kami rancang untuk mendukung tumbuh kembang anak secara utuh.</p>
+    </div>
+    <div class="card-grid reveal">
+      <div class="feature-card"><div class="icon-badge">🧩</div><h3>Pembelajaran Berbasis Bermain</h3><p>Belajar melalui permainan edukatif agar anak menyerap konsep dengan gembira.</p></div>
+      <div class="feature-card"><div class="icon-badge">🕌</div><h3>Pendidikan Karakter Islami</h3><p>Penanaman akhlak mulia melalui pembiasaan harian dan keteladanan.</p></div>
+      <div class="feature-card"><div class="icon-badge">📖</div><h3>Tahfiz Al-Qur'an &amp; Doa Harian</h3><p>Menghafal surah pendek dan doa sehari-hari secara rutin dan menyenangkan.</p></div>
+      <div class="feature-card"><div class="icon-badge">🥁</div><h3>Pengenalan Budaya Lokal</h3><p>Mengenalkan permainan, lagu, dan tradisi khas Buton dan Sulawesi Tenggara.</p></div>
+      <div class="feature-card"><div class="icon-badge">👨‍👩‍👧</div><h3>Kegiatan Parenting</h3><p>Kelas rutin bagi orang tua untuk mendukung tumbuh kembang anak di rumah.</p></div>
+      <div class="feature-card"><div class="icon-badge">🚌</div><h3>Field Trip &amp; Outing Class</h3><p>Belajar langsung dari lingkungan sekitar untuk pengalaman nyata.</p></div>
+      <div class="feature-card"><div class="icon-badge">🤸</div><h3>Senam &amp; Olahraga</h3><p>Kegiatan fisik rutin untuk melatih motorik kasar dan kesehatan anak.</p></div>
+      <div class="feature-card"><div class="icon-badge">🎭</div><h3>Pentas Seni &amp; Kreativitas</h3><p>Ruang tampil bagi anak untuk mengekspresikan bakat seni mereka.</p></div>
+      <div class="feature-card"><div class="icon-badge">🧼</div><h3>PHBS</h3><p>Pembiasaan Perilaku Hidup Bersih dan Sehat sejak dini.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider4" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section" id="fasilitas">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">🏫 Fasilitas</span>
+      <h2>Lingkungan Belajar yang Aman &amp; Nyaman</h2>
+    </div>
+    <div class="card-grid reveal">
+      <div class="feature-card"><div class="icon-badge">🪑</div><h3>Ruang Kelas Nyaman</h3><p>Ruang belajar dengan pencahayaan alami dan dekorasi ramah anak.</p></div>
+      <div class="feature-card"><div class="icon-badge">🛝</div><h3>Area Bermain Outdoor</h3><p>Halaman bermain luas dengan alat permainan yang aman dan terawat.</p></div>
+      <div class="feature-card"><div class="icon-badge">📚</div><h3>Perpustakaan Mini</h3><p>Koleksi buku cerita bergambar untuk menumbuhkan minat baca anak.</p></div>
+      <div class="feature-card"><div class="icon-badge">🧸</div><h3>Alat Permainan Edukatif (APE)</h3><p>APE untuk menstimulasi motorik dan kognitif anak.</p></div>
+      <div class="feature-card"><div class="icon-badge">🕋</div><h3>Mushola</h3><p>Tempat ibadah bagi anak dan guru untuk praktik salat dan doa bersama.</p></div>
+      <div class="feature-card"><div class="icon-badge">🚻</div><h3>Toilet Ramah Anak</h3><p>Fasilitas kebersihan berukuran dan berdesain sesuai kebutuhan anak.</p></div>
+      <div class="feature-card"><div class="icon-badge">🎥</div><h3>CCTV</h3><p>Pemantauan area sekolah untuk menjaga keamanan anak sepanjang hari.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider5" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section section-alt" id="kegiatan">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">📸 Kegiatan Sekolah</span>
+      <h2>Galeri Momen &amp; Keceriaan di TK Negeri Pembina</h2>
+      <p class="lead">Foto gedung sekolah sudah menggunakan dokumentasi asli. Untuk foto kegiatan lain, cukup ganti berkas pada folder <code>images/</code> dengan nama file yang sama.</p>
+    </div>
+    <div class="gallery-tabs reveal">
+      <button class="tab-btn active" data-filter="all">Semua</button>
+      <button class="tab-btn" data-filter="gedung">Gedung Sekolah</button>
+      <button class="tab-btn" data-filter="belajar">Belajar</button>
+      <button class="tab-btn" data-filter="ibadah">Ibadah</button>
+      <button class="tab-btn" data-filter="acara">Acara &amp; Pentas</button>
+    </div>
+    <div class="gallery-grid reveal" id="galleryGrid">
+      <figure class="gallery-item" data-cat="gedung"><img src="images/gedung-sekolah-1.jpg" alt="Gedung TK Negeri Pembina Baubau"><figcaption>Gedung TK Negeri Pembina Baubau</figcaption></figure>
+      <figure class="gallery-item" data-cat="gedung"><img src="images/gedung-sekolah-2.jpg" alt="Halaman sekolah"><figcaption>Halaman sekolah</figcaption></figure>
+      <figure class="gallery-item" data-cat="gedung"><img src="images/gedung-sekolah-3.jpg" alt="Area sekolah"><figcaption>Area sekolah</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="belajar"><img src="images/kegiatan-membaca.jpg" alt="Anak-anak membaca buku"><div class="ph"><span style="font-size:1.8rem;">📖</span><span>Membaca Buku</span></div><figcaption>Anak-anak membaca buku</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="belajar"><img src="images/kegiatan-menggambar.jpg" alt="Kegiatan menggambar dan mewarnai"><div class="ph"><span style="font-size:1.8rem;">🖍️</span><span>Menggambar</span></div><figcaption>Menggambar &amp; mewarnai</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="ibadah"><img src="images/kegiatan-doa.jpg" alt="Doa bersama dan pembiasaan karakter Islami"><div class="ph"><span style="font-size:1.8rem;">🕌</span><span>Doa Bersama</span></div><figcaption>Doa bersama &amp; pembiasaan karakter Islami</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="belajar"><img src="images/kegiatan-senam.jpg" alt="Senam pagi"><div class="ph"><span style="font-size:1.8rem;">🤸</span><span>Senam Pagi</span></div><figcaption>Senam pagi</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="acara"><img src="images/kegiatan-upacara.jpg" alt="Apel pagi"><div class="ph"><span style="font-size:1.8rem;">🚩</span><span>Apel Pagi</span></div><figcaption>Apel / upacara pagi</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="acara"><img src="images/kegiatan-pentas.jpg" alt="Pentas seni"><div class="ph"><span style="font-size:1.8rem;">🎭</span><span>Pentas Seni</span></div><figcaption>Pentas seni</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="acara"><img src="images/kegiatan-outing.jpg" alt="Outing Class dan Field Trip"><div class="ph"><span style="font-size:1.8rem;">🚌</span><span>Outing Class</span></div><figcaption>Outing Class &amp; Field Trip</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="acara"><img src="images/kegiatan-parenting.jpg" alt="Parenting bersama orang tua"><div class="ph"><span style="font-size:1.8rem;">👨‍👩‍👧</span><span>Parenting</span></div><figcaption>Parenting bersama orang tua</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="acara"><img src="images/kegiatan-wisuda.jpg" alt="Wisuda TK"><div class="ph"><span style="font-size:1.8rem;">🎓</span><span>Wisuda TK</span></div><figcaption>Wisuda TK</figcaption></figure>
+      <figure class="gallery-item img-missing" data-cat="belajar"><img src="images/kegiatan-phbs.jpg" alt="Kegiatan PHBS"><div class="ph"><span style="font-size:1.8rem;">🧼</span><span>PHBS</span></div><figcaption>Kegiatan PHBS</figcaption></figure>
+    </div>
+
+    <div class="news-cal-grid">
+      <div class="reveal">
+        <h3 style="margin-bottom:18px;">Berita Terbaru</h3>
+        <div class="news-card"><div class="news-date">14<br>Jul</div><div><strong>Pembukaan PPDB Tahun Ajaran Baru</strong><p style="margin:6px 0 0; font-size:.9rem; color:#5b6b74;">Pendaftaran peserta didik baru telah resmi dibuka, kuota terbatas.</p></div></div>
+        <div class="news-card"><div class="news-date">02<br>Jul</div><div><strong>Outing Class ke Kebun Edukasi</strong><p style="margin:6px 0 0; font-size:.9rem; color:#5b6b74;">Anak-anak belajar mengenal tanaman dan hewan secara langsung.</p></div></div>
+        <div class="news-card"><div class="news-date">20<br>Jun</div><div><strong>Pentas Seni Akhir Semester</strong><p style="margin:6px 0 0; font-size:.9rem; color:#5b6b74;">Menampilkan bakat menari, bernyanyi, dan mendongeng dari seluruh siswa.</p></div></div>
+      </div>
+      <div class="cal-panel reveal">
+        <h3>Kalender Kegiatan</h3>
+        <div class="cal-item"><span>Senam Pagi</span><span>Setiap Senin</span></div>
+        <div class="cal-item"><span>Tahfiz &amp; Doa Harian</span><span>Setiap Hari</span></div>
+        <div class="cal-item"><span>Kegiatan Parenting</span><span>Sebulan Sekali</span></div>
+        <div class="cal-item"><span>Outing Class</span><span>Per Semester</span></div>
+        <div class="cal-item" style="border-bottom:none;"><span>Pentas Seni</span><span>Akhir Semester</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider6" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section" id="ppdb">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">📝 PPDB</span>
+      <h2>Penerimaan Peserta Didik Baru</h2>
+      <p class="lead">Mari bergabung menjadi bagian dari keluarga besar TK Negeri Pembina Baubau.</p>
+    </div>
+
+    <div class="ppdb-steps reveal">
+      <div class="step-card"><div class="step-num">01</div><p style="font-size:.85rem; font-weight:600; margin:0;">Mengisi formulir pendaftaran</p></div>
+      <div class="step-card"><div class="step-num">02</div><p style="font-size:.85rem; font-weight:600; margin:0;">Melengkapi berkas persyaratan</p></div>
+      <div class="step-card"><div class="step-num">03</div><p style="font-size:.85rem; font-weight:600; margin:0;">Membayar biaya pendaftaran</p></div>
+      <div class="step-card"><div class="step-num">04</div><p style="font-size:.85rem; font-weight:600; margin:0;">Verifikasi data oleh sekolah</p></div>
+      <div class="step-card"><div class="step-num">05</div><p style="font-size:.85rem; font-weight:600; margin:0;">Pengumuman penerimaan</p></div>
+      <div class="step-card"><div class="step-num">06</div><p style="font-size:.85rem; font-weight:600; margin:0;">Daftar ulang</p></div>
+    </div>
+
+    <div class="ppdb-two-col">
+      <div class="reveal">
+        <h3>Persyaratan Pendaftaran</h3>
+        <ul class="req-list">
+          <li><span class="req-check">✓</span> Mengisi formulir pendaftaran</li>
+          <li><span class="req-check">✓</span> Fotokopi Akta Kelahiran</li>
+          <li><span class="req-check">✓</span> Fotokopi Kartu Keluarga (KK)</li>
+          <li><span class="req-check">✓</span> Fotokopi KTP orang tua/wali</li>
+          <li><span class="req-check">✓</span> Pas foto anak ukuran 3×4 sebanyak 2 lembar</li>
+        </ul>
+        <h3>Jadwal Pendaftaran</h3>
+        <p style="font-size:.94rem; color:#4B5C66;">Pendaftaran dibuka setiap tahun ajaran baru atau hingga kuota peserta didik terpenuhi. Hubungi kami via WhatsApp untuk info jadwal terbaru.</p>
+        <h3>Biaya Pendidikan</h3>
+        <table class="fee-table">
+          <thead><tr><th>Komponen</th><th>Biaya</th></tr></thead>
+          <tbody>
+            <tr><td>Biaya Pendaftaran <span style="font-weight:400;color:#5b6b74;">(satu kali saat mendaftar)</span></td><td>Rp 25.000</td></tr>
+            <tr><td>Biaya Pendidikan <span style="font-weight:400;color:#5b6b74;">(satu kali saat diterima)</span></td><td>Rp 350.000</td></tr>
+            <tr><td>SPP</td><td>Rp 10.000 / minggu</td></tr>
+          </tbody>
+        </table>
+        <p class="fee-note">*Rincian biaya dapat disesuaikan oleh pihak sekolah.</p>
+      </div>
+
+      <div class="ppdb-form reveal">
+        <h3>Formulir PPDB Online</h3>
+        <form id="ppdbForm">
+          <div class="form-grid-2">
+            <div class="form-row"><label for="namaAnak">Nama Lengkap Anak</label><input type="text" id="namaAnak" required></div>
+            <div class="form-row"><label for="tglLahir">Tanggal Lahir Anak</label><input type="date" id="tglLahir" required></div>
+          </div>
+          <div class="form-row"><label for="namaOrtu">Nama Orang Tua / Wali</label><input type="text" id="namaOrtu" required></div>
+          <div class="form-grid-2">
+            <div class="form-row"><label for="noHp">Nomor WhatsApp</label><input type="tel" id="noHp" placeholder="08xxxxxxxxxx" required></div>
+            <div class="form-row"><label for="emailOrtu">Email</label><input type="email" id="emailOrtu"></div>
+          </div>
+          <div class="form-row"><label for="pesanPPDB">Catatan Tambahan (opsional)</label><textarea id="pesanPPDB" rows="3"></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Kirim Pendaftaran via WhatsApp</button>
+          <div class="form-success" id="ppdbSuccess">Terima kasih! Data pendaftaran akan terkirim melalui WhatsApp — mohon lengkapi pesan lalu tekan kirim.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider7" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section section-alt" id="testimoni">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">💬 Testimoni Orang Tua</span>
+      <h2>Apa Kata Orang Tua Murid?</h2>
+    </div>
+    <div class="testi-track reveal" id="testiTrack">
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"Anak saya jadi lebih percaya diri dan hafal beberapa doa harian sejak masuk TK Negeri Pembina. Guru-gurunya sangat sabar dan penyayang."</p><div class="testi-name">Bunda Aisyah</div><div class="testi-role">Orang tua siswa kelompok B</div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"Suasana sekolah sangat ramah anak dan islami. Kegiatan parenting sangat membantu kami memahami cara mendampingi anak di rumah."</p><div class="testi-name">Ayah Farid</div><div class="testi-role">Orang tua siswa kelompok A</div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"Fasilitas bersih dan aman, ada CCTV jadi kami lebih tenang. Anak-anak juga senang karena banyak kegiatan seni dan bermain."</p><div class="testi-name">Bunda Nurul</div><div class="testi-role">Orang tua siswa kelompok B</div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"Sebagai sekolah negeri, biayanya sangat terjangkau namun kualitas pembelajaran dan perhatian gurunya luar biasa."</p><div class="testi-name">Ayah Ridho</div><div class="testi-role">Orang tua siswa kelompok A</div></div>
+    </div>
+    <div class="testi-nav reveal">
+      <button id="testiPrev" aria-label="Sebelumnya">←</button>
+      <button id="testiNext" aria-label="Berikutnya">→</button>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider8" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section" id="faq">
+  <div class="container" style="max-width:820px;">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">❓ FAQ</span>
+      <h2>Pertanyaan yang Sering Diajukan</h2>
+    </div>
+    <div class="reveal" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">Berapa usia minimal masuk TK? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Anak dapat mendaftar mulai usia 4 tahun untuk Kelompok A dan 5 tahun untuk Kelompok B pada tahun ajaran berjalan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Berapa jam belajar setiap harinya? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Kegiatan belajar berlangsung Senin–Jumat, pukul 07.30–11.30 WITA.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Kurikulum apa yang digunakan? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Kami memadukan kurikulum nasional PAUD dengan muatan nilai-nilai Islami dan pengenalan budaya lokal.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Apa saja program unggulan sekolah? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Di antaranya tahfiz Al-Qur'an, pendidikan karakter Islami, pengenalan budaya lokal, kegiatan parenting, field trip, dan pentas seni. Lihat selengkapnya pada bagian Program Unggulan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Berapa biaya pendidikan di sini? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Biaya pendaftaran Rp25.000 (satu kali saat mendaftar), biaya pendidikan Rp350.000 (satu kali saat diterima), dan SPP Rp10.000 per minggu.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Bagaimana cara mendaftar? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Isi formulir PPDB online pada bagian PPDB di website ini, atau datang langsung ke sekolah pada jam operasional.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-wrap"><svg id="divider9" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg></div>
+
+<section class="section section-alt" id="kontak">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">📍 Kontak</span>
+      <h2>Hubungi Kami</h2>
+      <p class="lead">Kami senang mendengar dari Bapak/Ibu. Kunjungi, telepon, atau kirim pesan kepada kami.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-card reveal">
+        <iframe class="map" loading="lazy" src="https://www.google.com/maps?q=Jl.+Budi+Utomo,+Wangkanapi,+Kecamatan+Wolio,+Kota+Baubau,+Sulawesi+Tenggara&output=embed"></iframe>
+        <div class="contact-info-list">
+          <div class="row"><span class="icon">📍</span><span>Jl. Budi Utomo, Kelurahan Wangkanapi, Kecamatan Wolio, Kota Baubau, Sulawesi Tenggara</span></div>
+          <div class="row"><span class="icon">💬</span><a href="https://wa.me/6282231777412" target="_blank" rel="noopener">0822-3177-7412 (WhatsApp)</a></div>
+          <div class="row"><span class="icon">✉️</span><a href="mailto:susukma06@gmail.com">susukma06@gmail.com</a></div>
+          <div class="row"><span class="icon">🕐</span><span>Senin–Jumat, 07.30–11.30 WITA</span></div>
+          <div class="row"><span class="icon">🔗</span>
+            <div class="social-row">
+              <a href="#" aria-label="Facebook">📘</a>
+              <a href="#" aria-label="Instagram">📸</a>
+              <a href="#" aria-label="TikTok">🎵</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form id="contactForm" class="ppdb-form">
+          <h3>Kirim Pesan</h3>
+          <div class="form-row"><label for="cNama">Nama</label><input type="text" id="cNama" required></div>
+          <div class="form-row"><label for="cEmail">Email</label><input type="email" id="cEmail" required></div>
+          <div class="form-row"><label for="cPesan">Pesan</label><textarea id="cPesan" rows="4" required></textarea></div>
+          <button type="submit" class="btn btn-sky btn-block">Kirim Pesan</button>
+          <div class="form-success" id="contactSuccess">Terima kasih! Aplikasi email Anda akan terbuka untuk mengirim pesan ini.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:#fff; margin-bottom:12px;"><span class="brand-badge">🏫</span><span>TK Negeri Pembina<br><small style="color:#b9cad2;">Baubau</small></span></div>
+        <p style="font-size:.88rem; color:#b9cad2;">Jl. Budi Utomo, Kelurahan Wangkanapi, Kecamatan Wolio, Kota Baubau, Sulawesi Tenggara.</p>
+        <p style="font-size:.88rem; color:#b9cad2;">Senin–Jumat, 07.30–11.30 WITA</p>
+        <div class="social-row" style="margin-top:12px;">
+          <a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div>
+        <h4>Jelajahi</h4>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#visimisi">Visi &amp; Misi</a>
+        <a href="#program">Program</a>
+        <a href="#fasilitas">Fasilitas</a>
+      </div>
+      <div>
+        <h4>Informasi</h4>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#ppdb">PPDB</a>
+        <a href="#faq">FAQ</a>
+        <a href="#testimoni">Testimoni</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <a href="https://wa.me/6282231777412" target="_blank" rel="noopener">0822-3177-7412</a>
+        <a href="mailto:susukma06@gmail.com">susukma06@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> TK Negeri Pembina Baubau. Seluruh hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6282231777412?text=Assalamu'alaikum%2C%20saya%20ingin%20bertanya%20tentang%20pendaftaran%20di%20TK%20Negeri%20Pembina%20Baubau." target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">✕</button>
+  <div class="lightbox-inner" id="lightboxInner"></div>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 10));
+
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const closeMenuBtn = document.getElementById('closeMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+const scrim = document.getElementById('scrim');
+function openMenu(){ mobileMenu.classList.add('open'); scrim.classList.add('open'); }
+function closeMenu(){ mobileMenu.classList.remove('open'); scrim.classList.remove('open'); }
+hamburgerBtn.addEventListener('click', openMenu);
+closeMenuBtn.addEventListener('click', closeMenu);
+scrim.addEventListener('click', closeMenu);
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); } });
+}, { threshold: 0.15 });
+revealEls.forEach(el => io.observe(el));
+
+function buildDivider(svgEl, colorA, colorB){
+  const w = 1200, h = 60, arches = 24, aw = w/arches;
+  let path = `M0 ${h} L0 ${h*0.4} `;
+  for(let i=0;i<arches;i++){
+    const cx = i*aw + aw/2;
+    path += `A ${aw/2} ${aw/2} 0 0 1 ${cx+aw/2} ${h*0.4} `;
+  }
+  path += `L${w} ${h} Z`;
+  svgEl.innerHTML = `<path d="${path}" fill="${colorA}"></path>`;
+  svgEl.style.background = colorB;
+}
+buildDivider(document.getElementById('divider1'), '#FFFFFF', '#FEFBF2');
+buildDivider(document.getElementById('divider2'), '#FEFBF2', '#FFFFFF');
+buildDivider(document.getElementById('divider3'), '#FFFFFF', '#FEFBF2');
+buildDivider(document.getElementById('divider4'), '#FEFBF2', '#FFFFFF');
+buildDivider(document.getElementById('divider5'), '#FFFFFF', '#FEFBF2');
+buildDivider(document.getElementById('divider6'), '#FEFBF2', '#FFFFFF');
+buildDivider(document.getElementById('divider7'), '#FFFFFF', '#FEFBF2');
+buildDivider(document.getElementById('divider8'), '#FEFBF2', '#FFFFFF');
+buildDivider(document.getElementById('divider9'), '#FFFFFF', '#FEFBF2');
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.classList.toggle('hide', filter !== 'all' && item.dataset.cat !== filter);
+    });
+  });
+});
+
+const lightbox = document.getElementById('lightbox');
+const lightboxInner = document.getElementById('lightboxInner');
+document.querySelectorAll('.gallery-item').forEach(item => {
+  item.addEventListener('click', () => {
+    lightboxInner.innerHTML = item.innerHTML.replace('figcaption>','figcaption style="position:static;background:none;color:#16425B;padding:14px 18px;">');
+    lightbox.classList.add('open');
+  });
+});
+document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+lightbox.addEventListener('click', (e) => { if(e.target === lightbox) lightbox.classList.remove('open'); });
+
+const testiTrack = document.getElementById('testiTrack');
+document.getElementById('testiNext').addEventListener('click', () => testiTrack.scrollBy({left:320, behavior:'smooth'}));
+document.getElementById('testiPrev').addEventListener('click', () => testiTrack.scrollBy({left:-320, behavior:'smooth'}));
+
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+    if(!isOpen){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+  });
+});
+
+document.getElementById('ppdbForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const namaAnak = document.getElementById('namaAnak').value;
+  const tglLahir = document.getElementById('tglLahir').value;
+  const namaOrtu = document.getElementById('namaOrtu').value;
+  const noHp = document.getElementById('noHp').value;
+  const pesan = document.getElementById('pesanPPDB').value;
+  const text = `Assalamu'alaikum, saya ingin mendaftarkan anak saya di TK Negeri Pembina Baubau.%0A%0ANama Anak: ${encodeURIComponent(namaAnak)}%0ATanggal Lahir: ${encodeURIComponent(tglLahir)}%0ANama Orang Tua: ${encodeURIComponent(namaOrtu)}%0ANo. WhatsApp: ${encodeURIComponent(noHp)}%0ACatatan: ${encodeURIComponent(pesan)}`;
+  document.getElementById('ppdbSuccess').classList.add('show');
+  window.open(`https://wa.me/6282231777412?text=${text}`, '_blank');
+});
+
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const nama = document.getElementById('cNama').value;
+  const email = document.getElementById('cEmail').value;
+  const pesan = document.getElementById('cPesan').value;
+  const subject = encodeURIComponent('Pesan dari Website - ' + nama);
+  const body = encodeURIComponent(`Nama: ${nama}\nEmail: ${email}\n\nPesan:\n${pesan}`);
+  document.getElementById('contactSuccess').classList.add('show');
+  window.location.href = `mailto:susukma06@gmail.com?subject=${subject}&body=${body}`;
+});
+</script>
+</body>
+</html>
